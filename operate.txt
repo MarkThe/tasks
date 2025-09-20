@@ -1,0 +1,14 @@
+in server folder run -- node main.js
+
+in src folder run npm run dev 
+
+for packages 
+
+npm install express sqlite sqlite3 cors
+
+npm update 
+
+-- 
+
+happy planning 
+ enjoy :>
